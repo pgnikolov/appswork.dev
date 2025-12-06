@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Apps Library · appswork.dev</title>
+    <meta name="description" content="A one‑page library of my apps and projects." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="container header">
+      <div class="brand">
+        <img class="brand-logo" src="assets/img/appswork-logo.png" alt="APPSWORK.DEV logo" />
+        <div>
+          <h1 class="site-title sr-only">appswork.dev</h1>
+        </div>
+      </div>
+
+    </header>
+
+    <main class="container">
+      <section class="intro">
+        <p>
+          Welcome! This is a simple one‑page catalog of my apps, tools, and experiments.
+        </p>
+      </section>
+
+      <section>
+        <div id="appsGrid" class="grid">
+          <!--
+            Tip: Duplicate this .card block to add more apps.
+            Fill in: data-tags, title, description, and links.
+          -->
+
+          <article class="card" data-tags="web utility qr qr-code generator">
+            <div class="card-info">
+              <div class="card-head">
+                <h3 class="card-title title">QRWaver</h3>
+                <img class="card-logo" src="assets/img/logo_wordmark.png" alt="QRWaver logo" />
+              </div>
+              <p class="card-desc">Generate and customize QR codes in your browser.</p>
+              <div class="card-meta">
+                <span class="tag">Web</span>
+                <span class="tag">Utility</span>
+                <span class="tag">QR</span>
+              </div>
+              <div class="card-actions">
+                <a class="button" href="https://qr.appswork.dev/" target="_blank" rel="noopener">Open</a>
+                <a class="button button-ghost" href="https://github.com/pgnikolov/QRWaver" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <p>
+        © <span id="year"></span> appswork.dev • Built with love and vanilla HTML/CSS/JS
+      </p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>
